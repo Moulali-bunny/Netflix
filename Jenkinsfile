@@ -29,7 +29,7 @@ pipeline {
 
         stage('Test') {
             steps {
-                echo "Running unit tests..."
+                echo "Running unit tests...."
                 sh 'mvn test'
             }
             post {
