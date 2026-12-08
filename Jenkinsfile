@@ -71,7 +71,7 @@ pipeline {
             echo "Pipeline completed successfully!"
         }
         failure {
-            echo "Pipeline FAILED...... Check logs above."
+            echo "Pipeline FAILED....... Check logs above."
         }
         always {
             cleanWs()
